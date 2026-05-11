@@ -1,0 +1,149 @@
+/* ==========================================
+   CONTENEUR PRINCIPAL
+========================================== */
+.catalog-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.section-subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.catalog-divider {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin-bottom: 50px;
+  margin-top: 50px;
+}
+
+/* Gestion des erreurs et chargements */
+.error-box {
+  color: #dc2626;
+  background-color: #fef2f2;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border: 1px solid #fca5a5;
+}
+
+.loading-text {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* ==========================================
+   SECTION 1 : TENDANCES IGDB
+========================================== */
+.igdb-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.igdb-card {
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.igdb-card:hover {
+  transform: translateY(-5px); 
+}
+
+.igdb-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.igdb-title {
+  font-size: 1rem;
+  margin: 0 0 10px 0;
+  color: #111827;
+}
+
+.igdb-rating {
+  font-size: 0.9rem;
+  color: #f59e0b;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* ==========================================
+   SECTION 2 : CATALOGUE LOCAL
+========================================== */
+
+/* La nouvelle classe pour remplacer le style inline */
+.local-subtitle {
+  margin-bottom: 30px;
+}
+
+.local-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.local-card {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.local-image-placeholder {
+  height: 150px;
+  background-color: #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.local-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.local-studio {
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Le bouton "Donner mon avis" */
+.btn-rate {
+  margin-top: auto; 
+  padding: 10px;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #374151;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.btn-rate:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+}

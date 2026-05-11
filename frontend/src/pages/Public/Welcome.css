@@ -1,0 +1,97 @@
+/* ==========================================
+   PAGE D'ACCUEIL / BIENVENUE
+========================================== */
+
+/* Conteneur principal pour centrer la boîte */
+.welcome-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+/* La grosse boîte blanche centrale */
+.landing-container {
+    max-width: 1100px;
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Titres et sous-titres */
+.hero-title {
+    color: #111827;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    color: #6b7280;
+    margin-bottom: 40px;
+}
+
+/* ==========================================
+   GRILLE DES FONCTIONNALITÉS
+========================================== */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.feature-card {
+    background-color: #f3f4f6;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+/* Petit effet sympa quand on passe la souris sur une carte */
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card p {
+    color: #4b5563;
+    margin-top: 10px;
+}
+
+/* ==========================================
+   BOUTONS ET LIENS
+========================================== */
+.cta-button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Zone "Déjà un compte ?" */
+.login-prompt {
+    margin-top: 20px;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.login-link {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.login-link:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}

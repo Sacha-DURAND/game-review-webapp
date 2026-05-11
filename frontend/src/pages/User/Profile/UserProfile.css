@@ -1,0 +1,145 @@
+/* ==========================================
+   PAGE : MON PROFIL
+========================================== */
+.profile-container {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.profile-title {
+    font-size: 2rem;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.profile-subtitle {
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+/* Grille pour séparer les différentes cartes */
+.profile-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.profile-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+.card-header {
+    font-size: 1.2rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #111827;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+.card-header.text-red {
+    color: #b91c1c;
+}
+
+/* Formulaire */
+.profile-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.form-group input {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.input-locked {
+    background-color: #f3f4f6;
+    color: #6b7280;
+    cursor: not-allowed;
+    border-color: #e5e7eb;
+}
+
+/* Boutons */
+.btn-save {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-start; /* Empêche le bouton de prendre toute la largeur */
+    transition: background-color 0.2s;
+}
+
+.btn-save:hover {
+    background-color: #1d4ed8;
+}
+
+/* Zone de Danger */
+.danger-zone {
+    border-color: #fca5a5;
+    background-color: #fffefb;
+}
+
+.danger-description {
+    color: #4b5563;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.btn-danger {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: all 0.2s;
+}
+
+.btn-danger:hover {
+    background-color: #fecaca;
+}
+
+/* Messages d'alerte */
+.message-box {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.message-box.error { background-color: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
+.message-box.success { background-color: #dcfce7; color: #15803d; border: 1px solid #86efac; }

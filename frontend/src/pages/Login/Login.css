@@ -1,0 +1,121 @@
+/* src/pages/Login/Login.css */
+
+.auth-container {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.auth-title {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #111827;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.sidebar-logo h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+.auth-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.auth-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.auth-input:focus {
+    border-color: #111827;
+}
+
+.auth-button {
+    padding: 12px;
+    background-color: rgb(37, 99, 235);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+.auth-button:hover {
+    background-color: #374151;
+}
+
+.auth-link-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-link {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+.auth-link-highlight {
+    color: #111827;
+    font-weight: 600;
+}
+
+
+.acceuil-link {
+    /* Tes propriétés de base */
+    padding: 5px;
+    margin: 5px; /* Augmenté un peu pour décoller du bord de l'écran */
+    font-size: 1.2rem;
+    color: #111827;
+    text-decoration: none;
+    font-weight: bold; /* Pour l'aspect "Logo" */
+    
+    /* Positionnement */
+    display: inline-block; 
+    position: absolute; /* Le place en haut à gauche sans pousser le reste */
+    top: 10px;
+    left: 10px;
+    
+    transition: opacity 0.2s;
+}
+
+.acceuil-link:hover {
+    opacity: 0.7; /* Petit effet au survol */
+}

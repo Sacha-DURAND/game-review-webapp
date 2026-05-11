@@ -1,0 +1,15 @@
+/* --- CSS Reset Universel --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Crucial : inclut les bordures dans le calcul de la taille */
+}
+
+html, body, #root {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f9fafb; /* Un gris ultra clair très élégant */
+    color: #111827; /* Un noir adouci pour moins fatiguer les yeux */
+    overflow-x: hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}

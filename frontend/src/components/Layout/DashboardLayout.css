@@ -1,0 +1,229 @@
+/* Le conteneur principal prend tout l'écran et coupe le défilement global */
+.dashboard-layout {
+    display: flex;
+    height: 100vh;
+    background-color: #f3f4f6; /* Gris très clair pour le fond */
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* ================== SIDEBAR ================== */
+.sidebar {
+    width: 260px;
+    background-color: #111827; /* Noir/Bleu très foncé */
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-logo {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    border-bottom: 1px solid #1f2937;
+    text-decoration: none;
+}
+/* On retire tout style de lien par défaut */
+.logo-link {
+    text-decoration: none ; 
+    display: block;
+    width: 100%;
+}
+
+.logo-link :hover{
+    color: #9ca3af;
+}
+
+
+
+
+
+
+.sidebar-nav {
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-section {
+    padding: 0 24px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+    font-size: 0.75rem;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: bold;
+}
+
+.nav-item {
+    padding: 12px 24px;
+    color: #d1d5db;
+    text-decoration: none;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-item:hover {
+    background-color: #1f2937;
+    color: white;
+}
+
+.nav-item.active {
+    background-color: #2563eb; /* Bleu pro */
+    color: white;
+    border-left: 4px solid #60a5fa;
+}
+
+/* ================== PARTIE DROITE ================== */
+.main-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Empêche la page entière de scroller */
+}
+
+/* TOPBAR */
+.topbar {
+    height: 70px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+}
+
+.topbar-search input {
+    padding: 10px 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    width: 250px;
+    outline: none;
+}
+
+.topbar-search input:focus {
+    border-color: #2563eb;
+}
+
+.topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #374151;
+}
+
+.logout-btn {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #fecaca;
+}
+
+
+/* ZONE DE CONTENU CENTRAL */
+.content-area {
+    flex: 1;
+    padding: 30px 30px 0 30px;
+    overflow-y: auto; /* Seule cette zone scroll si le contenu est long ! */
+    display: flex;          /* <-- 1. Ajoute ceci pour activer le mode flex */
+    flex-direction: column; /* <-- 2. Ajoute ceci pour que le contenu s'empile de haut en bas */
+}
+
+
+/* Pousse automatiquement le Footer tout en bas de l'écran */
+.page-content {
+    flex: 1; 
+}
+
+
+.footer {
+    background-color: transparent;
+    padding: 32px 20px;
+    margin-top: auto; /* Pousse le footer tout en bas */
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #6b7280;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #111827;
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   NOUVELLES CLASSES TOPBAR (Anciens styles en ligne)
+========================================== */
+
+/* Le texte rouge "Mode Administrateur" */
+.admin-badge {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+/* La boîte qui contient les boutons de connexion */
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Lien LOG IN */
+.btn-login {
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.btn-login:hover {
+    color: #111827; /* Devient plus foncé au survol */
+}
+
+/* Bouton SIGN UP */
+.btn-signup {
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-signup:hover {
+    background-color: #1d4ed8; /* Bleu un peu plus sombre */
+}
+
+.btn-signup:active {
+    transform: scale(0.95); /* Petit effet de clic très agréable */
+}

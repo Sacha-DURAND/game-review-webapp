@@ -1,0 +1,28 @@
+DROP TABLE IF EXISTS games CASCADE;
+
+CREATE TABLE games (
+    id SERIAL PRIMARY KEY,
+    
+    -- L'ID d'IGDB (Ultra important pour ne pas avoir de doublons plus tard)
+    igdb_id INTEGER UNIQUE, 
+    
+    title VARCHAR(255) NOT NULL,
+    
+    -- On garde ta description (qui correspond au 'summary' d'IGDB)
+    description TEXT,
+    
+    -- Le studio principal (extrait de 'involved_companies' d'IGDB)
+    studio VARCHAR(255),
+    
+    release_date DATE,
+
+    
+    -- NOUVEAU : Les genres, stockés simplement sous forme de texte (ex: "RPG, Action")
+    genres VARCHAR(255),
+    
+    -- NOUVEAU : Les plateformes (ex: "PC, PS5, Xbox")
+    platforms VARCHAR(255),
+    
+    -- NOUVEAU : La note moyenne de la presse ou de la communauté (sur 100 dans IGDB)
+    igdb_rating DECIMAL(4,2)
+);

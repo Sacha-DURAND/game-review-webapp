@@ -1,0 +1,178 @@
+/* ==========================================
+   PAGE : GESTION DES UTILISATEURS
+========================================== */
+
+.users-page-title {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    margin-top: 0;
+    color: #111827;
+}
+
+.users-page-subtitle {
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.error-message {
+    color: #dc2626;
+    background-color: #fef2f2;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   TABLEAU
+========================================== */
+
+.table-container {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    table-layout: fixed;
+}
+
+.users-table thead {
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.users-table th {
+    padding: 15px 20px;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+.users-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.users-table tbody tr:last-child {
+    border-bottom: none; /* Enlève la ligne du bas pour le dernier élément */
+}
+
+.users-table td {
+    padding: 15px 20px;
+}
+
+.users-table thead th:nth-child(1) {
+    width: 10%;
+}
+.users-table thead th:nth-child(1) {
+    width: 25%;
+}
+.users-table thead th:nth-child(1) {
+    width: 35%;
+}
+.users-table thead th:nth-child(1) {
+    width: 10%;
+}
+.users-table thead th:nth-child(1) {
+    width: 20%;
+}
+
+/* ==========================================
+   ÉLÉMENTS SPÉCIFIQUES
+========================================== */
+
+.text-right {
+    text-align: right;
+}
+
+.col-id {
+    color: #6b7280;
+}
+
+.col-pseudo {
+    font-weight: bold;
+    color: #111827;
+}
+
+/* Les badges de Rôle */
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.badge-admin {
+    background-color: #fef08a;
+    color: #854d0e;
+    font-weight: bold;
+}
+
+.badge-member {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+/* Le bouton de suppression */
+.btn-delete {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.btn-delete:hover {
+    background-color: #fecaca;
+}
+
+.empty-state {
+    padding: 20px;
+    text-align: center;
+    color: #6b7280;
+}
+
+/* Conteneur pour aligner les boutons de confirmation */
+.delete-confirm-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.confirm-text {
+    font-size: 0.85rem;
+    color: #dc2626;
+    font-weight: bold;
+}
+
+/* Boutons de confirmation individuels */
+.btn-confirm-yes, .btn-confirm-no {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-confirm-yes {
+    background-color: #ef4444; /* Rouge vif */
+    color: white;
+}
+
+.btn-confirm-yes:hover {
+    background-color: #dc2626;
+}
+
+.btn-confirm-no {
+    background-color: #e5e7eb; /* Gris */
+    color: #374151;
+}
+
+.btn-confirm-no:hover {
+    background-color: #d1d5db;
+}
